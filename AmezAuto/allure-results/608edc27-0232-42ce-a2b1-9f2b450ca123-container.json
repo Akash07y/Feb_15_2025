@@ -1,0 +1,1 @@
+{"uuid":"608edc27-0232-42ce-a2b1-9f2b450ca123","name":"Suite","children":["8a4342e6-c13e-45e1-9980-d54d048e53fa"],"befores":[{"name":"cleanAllureResultsAndScreenshots","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1752762174607,"stop":1752762174756}],"afters":[],"start":1752762174581,"stop":1752762174872}

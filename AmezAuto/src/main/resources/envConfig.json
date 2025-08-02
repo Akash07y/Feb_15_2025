@@ -1,0 +1,22 @@
+{
+  "activeEnv": "QA",
+  "environments": {
+    "QA": {
+      "baseUrl": "https://www.amazon.in/",
+      "username": "testvelo93@gmail.com",
+      "password": "Tester@102030"
+    },
+	
+	"Stage": {
+	  "baseUrl": "https://www.amazon.in/",
+	  "username": "testvelo93@gmail.com",
+	  "password": "Tester@102030"
+	},
+	
+	"Prod": {
+	  "baseUrl": "https://www.amazon.in/",
+	  "username": "testvelo93@gmail.com",
+	  "password": "Tester@102030"
+	}
+  }
+}
